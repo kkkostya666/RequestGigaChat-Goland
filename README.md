@@ -313,18 +313,4 @@ docker-compose logs -f normalize-global-service
 docker exec -it normalize-global-service sh
 ```
 
-## 📄 Лицензия
 
-MIT License
-
-## 🤝 Вклад в проект
-
-1. Fork репозитория
-2. Создайте feature branch
-3. Commit изменения
-4. Push в branch
-5. Создайте Pull Request
-
-## 📞 Поддержка
-
-Если у вас есть вопросы или проблемы, создайте issue в репозитории.
